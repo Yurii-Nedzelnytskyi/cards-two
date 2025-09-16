@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <script>
+    const suits = ["diamond", "heart", "club", "spade"];
+    const ranks = ["six", "seven", "eight", "nine", "ten", "jack", "queen", "king", "ace"]; 
+
+    let html = ""
+
+    for (const suit of suits) {
+      for (const rank of ranks) {
+        html += `
+          <div class="card ${suit} ${rank}">
+            <div class="inner">
+              <div class="front"></div>
+              <div class="back"></div>
+            </div>
+          </div>
+        `
+      }
+    }
+
+    document.write(html)
+  </script>
+</body>
+
+</html>
